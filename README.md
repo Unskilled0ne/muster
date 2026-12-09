@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `muster` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # muster
 
 **Dynamic dispatch gated by an action allowlist — unsafe reflection proven blocked both ways in CI.**
